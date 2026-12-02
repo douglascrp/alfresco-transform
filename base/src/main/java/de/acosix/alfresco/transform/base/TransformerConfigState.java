@@ -1,5 +1,5 @@
 /*
- * Copyright 2021 - 2022 Acosix GmbH
+ * Copyright 2021 - 2026 Acosix GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -17,7 +17,7 @@ package de.acosix.alfresco.transform.base;
 
 import java.util.Set;
 
-import org.alfresco.transform.client.model.config.SupportedSourceAndTarget;
+import org.alfresco.transform.config.SupportedSourceAndTarget;
 
 /**
  * Instances of this interface encapsulate the configuration state of a specific transformer

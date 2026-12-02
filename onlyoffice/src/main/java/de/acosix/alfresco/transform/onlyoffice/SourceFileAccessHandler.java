@@ -1,5 +1,5 @@
 /*
- * Copyright 2021 - 2022 Acosix GmbH
+ * Copyright 2021 - 2026 Acosix GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -128,6 +128,7 @@ public class SourceFileAccessHandler extends AbstractHandler
             else
             {
                 LOGGER.warn("OnlyOffice sent authorization token but transformer was not configured to use / validate tokens");
+                validAuthorization = false;
             }
         }
         else if (this.tokenManager != null)

@@ -1,5 +1,5 @@
 /*
- * Copyright 2021 - 2022 Acosix GmbH
+ * Copyright 2021 - 2026 Acosix GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -20,11 +20,12 @@ import java.io.PrintWriter;
 import java.io.Writer;
 import java.nio.charset.StandardCharsets;
 import java.util.Map;
+import java.util.Map.Entry;
 import java.util.Set;
 
-import org.alfresco.transform.client.model.config.TransformOption;
-import org.alfresco.transform.client.model.config.TransformOptionGroup;
-import org.alfresco.transform.client.model.config.TransformOptionValue;
+import org.alfresco.transform.config.TransformOption;
+import org.alfresco.transform.config.TransformOptionGroup;
+import org.alfresco.transform.config.TransformOptionValue;
 import org.eclipse.jetty.http.HttpMethod;
 import org.eclipse.jetty.http.HttpStatus;
 import org.eclipse.jetty.http.MimeTypes;
@@ -101,17 +102,20 @@ public class TestFormHandler extends AbstractHandler
 
         writer.write("\t\t\t<table>\n");
         writer.write("\t\t\t\t<tbody>\n");
-        this.writeFormControl(writer, "file *", "file", "file");
+        this.writeFormControl(writer, "file", "file", "file");
+        this.writeFormControl(writer, "directAccessUrl", "directAccessUrl", "text");
+        this.writeFormControl(writer, "sourceFilename", "sourceFilename", "text");
         this.writeFormControl(writer, "sourceMimetype *", "sourceMimetype", "text");
+        this.writeFormControl(writer, "sourceEncoding*", "sourceEncoding", "text");
         this.writeFormControl(writer, "targetExtension *", "targetExtension", "text");
         this.writeFormControl(writer, "targetMimetype *", "targetMimetype", "text");
         this.writeFormControl(writer, "timeout", "timeout", "text");
         writer.write("\t\t\t\t</tbody>\n");
 
         final Map<String, Set<TransformOption>> rootTransformOptions = this.registry.getAllRootTransformOptions();
-        for (final Set<TransformOption> rootSet : rootTransformOptions.values())
+        for (final Entry<String, Set<TransformOption>> rootSetEntry : rootTransformOptions.entrySet())
         {
-            this.writeOptionSet(writer, rootSet);
+            this.writeOptionSet(writer, rootSetEntry.getKey(), rootSetEntry.getValue());
         }
 
         writer.write("\t\t\t\t<tbody>\n");
@@ -123,15 +127,19 @@ public class TestFormHandler extends AbstractHandler
         writer.write("\t</div>\n\t<div>\n\t\t<a href=\"/log\">Log entries</a>\n\t</div>\n</body>\n</html>");
     }
 
-    private void writeOptionSet(final Writer writer, final Set<TransformOption> options) throws IOException
+    private void writeOptionSet(final Writer writer, final String name, final Set<TransformOption> options) throws IOException
     {
         writer.write("\t\t\t\t<tbody>\n");
-        writer.write("\t\t\t\t\t<tr><td class=\"optionGroupStart\" colspan=\"2\">Start option group</td>");
+        writer.write("\t\t\t\t\t<tr><td class=\"optionGroupStart\" colspan=\"2\">Start option group &quot;");
+        Encode.forHtml(writer, name);
+        writer.write("&quot;</td>");
         for (final TransformOption option : options)
         {
             this.writeOption(writer, option);
         }
-        writer.write("\t\t\t\t\t<tr><td class=\"optionGroupEnd\" colspan=\"2\">End option group</td>");
+        writer.write("\t\t\t\t\t<tr><td class=\"optionGroupEnd\" colspan=\"2\">End option group &quot;");
+        Encode.forHtml(writer, name);
+        writer.write("&quot;</td>");
         writer.write("\t\t\t\t</tbody>\n");
     }
 

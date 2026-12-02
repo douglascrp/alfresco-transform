@@ -1,5 +1,5 @@
 /*
- * Copyright 2021 - 2022 Acosix GmbH
+ * Copyright 2021 - 2026 Acosix GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -122,7 +122,9 @@ public class OnlyOfficeTransformerApplication extends TransformerApplication
     {
         final HandlerList handlerList = super.createEndpoints();
 
-        handlerList.addHandler(new SourceFileAccessHandler(this.context, this.sharedFileAccessor));
+        final SourceFileAccessHandler sourceFileAccessHandler = new SourceFileAccessHandler(this.context, this.sharedFileAccessor);
+        sourceFileAccessHandler.setTokenManager(this.tokenManager);
+        handlerList.addHandler(sourceFileAccessHandler);
 
         return handlerList;
     }
