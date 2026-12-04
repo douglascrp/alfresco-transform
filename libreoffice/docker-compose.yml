@@ -1,0 +1,17 @@
+
+services:
+    transformer:
+        image: acosix/alfresco-transform-libreoffice:latest
+        ports:
+            - 8080:8080
+            - 8000:8000
+        environment:
+            - DEBUG=true
+            - JAVA_XMS=256M
+            - LANG=pt_BR.UTF-8
+            - LC_ALL=pt_BR.UTF-8
+            - T_libreoffice.locale=pt-BR
+            - T_libreoffice.officeHome=/opt/libreoffice
+            - T_libreoffice.portNumbers=2002,2003
+            - T_application.host=transformer
+        restart: unless-stopped

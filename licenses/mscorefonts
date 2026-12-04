@@ -1,0 +1,8 @@
+Microsoft Core Fonts (msttcorefonts / ttf-mscorefonts-installer)
+
+These fonts are subject to the Microsoft TrueType Fonts EULA and are NOT redistributed
+by this project. The LibreOffice Docker image build installs them by downloading through
+the distribution package `ttf-mscorefonts-installer`, accepting the EULA non-interactively
+at image build time.
+
+Do not vendor or commit the font binaries into this repository.

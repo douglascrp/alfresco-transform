@@ -1,0 +1,23 @@
+FROM ${docker.image.organisation}/alfresco-transform-base:${project.version}
+
+ARG LIBREOFFICE_LOCALE=${libreoffice.locale}
+ENV LIBREOFFICE_LOCALE=${LIBREOFFICE_LOCALE}
+ENV JAVA_XMS=256M
+
+USER root
+
+COPY install-libreoffice.sh /tmp/install-libreoffice.sh
+RUN chmod +x /tmp/install-libreoffice.sh \
+  && /tmp/install-libreoffice.sh \
+  && rm -f /tmp/install-libreoffice.sh
+
+COPY maven/${project.build.finalName}-shaded.jar /var/lib/acosix-transformer/transformer-app.jar
+RUN chown transformer:transformer /var/lib/acosix-transformer/transformer-app.jar
+
+LABEL vendor="${docker.labels.vendor}" \
+   ${docker.labels.namespace}.version="${project.version.majorVersion}.${project.version.minorVersion}.${project.version.incrementalVersion}" \
+   ${docker.labels.namespace}.is-beta="" \
+   ${docker.labels.namespace}.is-production="" \
+   ${docker.labels.namespace}.release-date="${docker.labels.release-date}" \
+   ${docker.labels.namespace}.maintainer="${docker.labels.maintainer}" \
+   ${docker.labels.namespace}.libreoffice.locale="${LIBREOFFICE_LOCALE}"

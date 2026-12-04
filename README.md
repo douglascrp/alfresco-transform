@@ -34,6 +34,10 @@ Within the alfresco-transform-core GitHub project, Alfresco provides a [common b
 - [OnlyOffice transformer](./docs/OnlyOfficeTransformer.md) using the [OnlyOffice Conversion API](https://api.onlyoffice.com/editors/conversionapi) found in [OnlyOffice Document Server / ONLYOFFICE Docs](https://github.com/ONLYOFFICE/Docker-DocumentServer)
     - Slightly higher priority for converting MS Office formats to PDF / images compared to Alfresco's LibreOffice transformer due to higher result quality
     - Slightly lower priority for converting OpenDocument formats to PDF / images compared to Alfresco's LibreOffice transformer, as tests - specifically with presentations - have shown OnlyOffice to produce strange PDF fragments in some cases
+- [LibreOffice transformer](./docs/LibreOfficeTransformer.md) using a local JodConverter 4.4.x process pool (`soffice` inside the same container)
+    - Conversion parity with Alfresco's LibreOffice engine, plus PDF/A, spreadsheet layout options and direct PNG/JPEG thumbnails
+    - Default priority `50` so OnlyOffice remains preferred for MS Office while LibreOffice remains preferred for ODF
+    - Hardened LibreOffice user profile, Microsoft core fonts and locale-specific language packs in the Docker image
 - [Misc transformer](./docs/MiscTransformer.md)
     - Chrome / Chromium DevTools-based conversion of HTML / SVG to PDF / PNG / JPEG, incl. pipeline to various image variants
     - RFC 822 emails to HTML, incl. pipeline via DevTools to PDF / image variants
@@ -57,6 +61,9 @@ This project depends on and also includes the following projects / libraries in 
 - [Jakarta Mail](https://eclipse-ee4j.github.io/mail/), Eclipse Public License Version 2.0
 - [Jakarta Activation](https://jakarta.ee/specifications/activation/2.0/), Oracle, BSD-3-Clause
 - [OWASP Java Encoder](https://owasp.org/owasp-java-encoder/), BSD 3-Clause "New" or "Revised" License
+- [JodConverter](https://github.com/jodconverter/jodconverter), Apache License Version 2.0
+- [LibreOffice](https://www.libreoffice.org/) (runtime in Docker images), Mozilla Public License Version 2.0
+- Microsoft core fonts (runtime in LibreOffice Docker images via `ttf-mscorefonts-installer`), Microsoft Fonts EULA — downloaded at image build time, not redistributed in this repository
 - Alfresco Transform Model, GNU Lesser General Public License Version 3
 
 The license / copyright notices as provided by each project can be found in the [licenses](./licenses/) directory.
@@ -67,6 +74,7 @@ This project currently builds the following Docker images, available on DockerHu
 
 - acosix/alfresco-transform-base
 - acosix/alfresco-transform-onlyoffice
+- acosix/alfresco-transform-libreoffice
 - acosix/alfresco-transform-misc
 
 This project currently builds the following Maven / Java artifacts, available on Maven Central (release versions) or Sonatype Open Source Repository Hosting (SNAPSHOTS) - excluding POMs, as well as other technical or semantically empty artifacts:
@@ -86,6 +94,11 @@ This project currently builds the following Maven / Java artifacts, available on
 - de.acosix.alfresco.transform:de.acosix.alfresco.transform.misc:sources:jar
 - de.acosix.alfresco.transform:de.acosix.alfresco.transform.misc:shaded-sources:jar
 - de.acosix.alfresco.transform:de.acosix.alfresco.transform.misc:javadoc:jar
+- de.acosix.alfresco.transform:de.acosix.alfresco.transform.libreoffice:jar
+- de.acosix.alfresco.transform:de.acosix.alfresco.transform.libreoffice:shaded:jar
+- de.acosix.alfresco.transform:de.acosix.alfresco.transform.libreoffice:sources:jar
+- de.acosix.alfresco.transform:de.acosix.alfresco.transform.libreoffice:shaded-sources:jar
+- de.acosix.alfresco.transform:de.acosix.alfresco.transform.libreoffice:javadoc:jar
 
 ## Using SNAPSHOT builds
 
