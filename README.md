@@ -38,6 +38,7 @@ Within the alfresco-transform-core GitHub project, Alfresco provides a [common b
     - Conversion parity with Alfresco's LibreOffice engine, plus PDF/A, spreadsheet layout options and direct PNG/JPEG thumbnails
     - Default priority `50` so OnlyOffice remains preferred for MS Office while LibreOffice remains preferred for ODF
     - Hardened LibreOffice user profile, Microsoft core fonts and locale-specific language packs in the Docker image
+    - When replacing Alfresco's LibreOffice engine on ACS Community, deploy the repository pipeline alias example so stock pipelines that expect the transformer name `libreoffice` keep working — see [LibreOfficeTransformer.md](./docs/LibreOfficeTransformer.md#alfresco-repository-integration) and [`libreoffice/examples/alfresco-repo/`](./libreoffice/examples/alfresco-repo/)
 - [Misc transformer](./docs/MiscTransformer.md)
     - Chrome / Chromium DevTools-based conversion of HTML / SVG to PDF / PNG / JPEG, incl. pipeline to various image variants
     - RFC 822 emails to HTML, incl. pipeline via DevTools to PDF / image variants

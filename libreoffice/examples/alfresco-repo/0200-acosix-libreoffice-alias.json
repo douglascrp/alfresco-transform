@@ -1,0 +1,1695 @@
+{
+  "transformers": [
+    {
+      "transformerName": "libreoffice",
+      "transformerFailover": [
+        "LibreOfficeDocument",
+        "LibreOfficeSpreadsheet",
+        "LibreOfficePresentation",
+        "LibreOfficeDrawing"
+      ],
+      "supportedSourceAndTargetList": [
+        {
+          "sourceMediaType": "application/vnd.visio2013",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.visio2013",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 4194304
+        },
+        {
+          "sourceMediaType": "application/vnd.visio",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.graphics",
+          "targetMediaType": "image/svg+xml",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.visio",
+          "targetMediaType": "image/svg+xml",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.graphics",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.graphics",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.visio",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.visio2013",
+          "targetMediaType": "application/vnd.oasis.opendocument.graphics",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.visio",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 4194304
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.graphics",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.visio2013",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.visio",
+          "targetMediaType": "application/vnd.oasis.opendocument.graphics",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.visio2013",
+          "targetMediaType": "image/svg+xml",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.slide",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.presentation.macroenabled.12",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.template.macroenabled.12",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation-template",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress.template",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.template.macroenabled.12",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.slide",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 41943040
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.slide.macroenabled.12",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.template",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.template",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.template.macroenabled.12",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation-template",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.presentation.macroenabled.12",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 50331648
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.slide.macroenabled.12",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 50331648
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.slide.macroenabled.12",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.addin.macroenabled.12",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.slide",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.template",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.addin.macroenabled.12",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.slideshow.macroenabled.12",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.presentation.macroenabled.12",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.addin.macroenabled.12",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress.template",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.slideshow.macroenabled.12",
+          "targetMediaType": "application/pdf",
+          "priority": 110,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.slide",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation-template",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress",
+          "targetMediaType": "application/vnd.openxmlformats-officedocument.presentationml.slide",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress.template",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.template.macroenabled.12",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.slideshow.macroenabled.12",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.template",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.presentation.macroenabled.12",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress.template",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 4194304
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.presentation.macroenabled.12",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.slide.macroenabled.12",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.slide.macroenabled.12",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.template",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.template.macroenabled.12",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation-template",
+          "targetMediaType": "application/vnd.ms-powerpoint",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.presentation.macroenabled.12",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation-template",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.addin.macroenabled.12",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.template.macroenabled.12",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 50331648
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 50331648
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.slide",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 41943040
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress.template",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.slide.macroenabled.12",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+          "targetMediaType": "application/pdf",
+          "priority": 110,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.addin.macroenabled.12",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 50331648
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.slide",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.impress.template",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.presentation-template",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint.addin.macroenabled.12",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.template",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 41943040
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-powerpoint",
+          "targetMediaType": "application/vnd.oasis.opendocument.presentation",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc.template",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/csv",
+          "targetMediaType": "application/pdf",
+          "priority": 55,
+          "maxSourceSizeBytes": 15728640
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.binary.macroenabled.12",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 18874368
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.macroenabled.12",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel",
+          "targetMediaType": "text/tab-separated-values",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.binary.macroenabled.12",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.binary.macroenabled.12",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.binary.macroenabled.12",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/tab-separated-values",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc.template",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc.template",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/csv",
+          "targetMediaType": "text/tab-separated-values",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.macroenabled.12",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/csv",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc",
+          "targetMediaType": "text/csv",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.macroenabled.12",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel",
+          "targetMediaType": "text/csv",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc.template",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.macroenabled.12",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 18874368
+        },
+        {
+          "sourceMediaType": "text/csv",
+          "targetMediaType": "application/vnd.ms-excel",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.template.macroenabled.12",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "targetMediaType": "text/csv",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.macroenabled.12",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.macroenabled.12",
+          "targetMediaType": "text/csv",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc.template",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc.template",
+          "targetMediaType": "text/csv",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.macroenabled.12",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/tab-separated-values",
+          "targetMediaType": "application/vnd.ms-excel",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc",
+          "targetMediaType": "application/vnd.ms-excel",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "targetMediaType": "text/tab-separated-values",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/tab-separated-values",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.binary.macroenabled.12",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 18874368
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.binary.macroenabled.12",
+          "targetMediaType": "application/vnd.ms-excel",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "targetMediaType": "text/tab-separated-values",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+          "targetMediaType": "application/vnd.ms-excel",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.binary.macroenabled.12",
+          "targetMediaType": "text/tab-separated-values",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 12582912
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.template.macroenabled.12",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+          "targetMediaType": "text/tab-separated-values",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "targetMediaType": "text/tab-separated-values",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "targetMediaType": "application/vnd.ms-excel",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc",
+          "targetMediaType": "text/tab-separated-values",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/csv",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+          "targetMediaType": "text/csv",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.macroenabled.12",
+          "targetMediaType": "text/tab-separated-values",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.binary.macroenabled.12",
+          "targetMediaType": "text/csv",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/tab-separated-values",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "targetMediaType": "application/vnd.ms-excel",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/tab-separated-values",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 12582912
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc.template",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/tab-separated-values",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/csv",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "targetMediaType": "application/vnd.ms-excel",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc.template",
+          "targetMediaType": "application/vnd.ms-excel",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc.template",
+          "targetMediaType": "text/tab-separated-values",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/tab-separated-values",
+          "targetMediaType": "text/csv",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.macroenabled.12",
+          "targetMediaType": "application/vnd.ms-excel",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/csv",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.spreadsheet",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/tab-separated-values",
+          "targetMediaType": "text/html",
+          "priority": 55,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.template.macroenabled.12",
+          "targetMediaType": "application/pdf",
+          "priority": 110,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.calc",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/csv",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "targetMediaType": "application/vnd.oasis.opendocument.spreadsheet-template",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-excel.sheet.binary.macroenabled.12",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer.template",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.template",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/rtf",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/msword",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text-template",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/plain",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/rtf",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/rtf",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text-template",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/dita+xml",
+          "targetMediaType": "application/pdf",
+          "priority": 110,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/rtf",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/xml",
+          "targetMediaType": "application/pdf",
+          "priority": 110,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.document.macroenabled.12",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/html",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text-template",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/rtf",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/wordperfect",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.template.macroenabled.12",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.document.macroenabled.12",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.template.macroenabled.12",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer.template",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/xml",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.template",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/msword",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/msword",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 18874368
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.template",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/plain",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/wordperfect",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/msword",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/plain",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 5242880
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer.template",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.document.macroenabled.12",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.template.macroenabled.12",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/msword",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/wordperfect",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 15728640
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer.template",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/dita+xml",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.document.macroenabled.12",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/msword",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.template",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 15728640
+        },
+        {
+          "sourceMediaType": "application/rtf",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/html",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer.template",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/dita+xml",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/plain",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.document.macroenabled.12",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 18874368
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.template.macroenabled.12",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": 18874368
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text-template",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.template",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer.template",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/html",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/plain",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text-template",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/wordperfect",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/html",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text-template",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/plain",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/wordperfect",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.template",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/html",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/plain",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.template",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text-template",
+          "targetMediaType": "application/pdf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/xml",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.document.macroenabled.12",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.template.macroenabled.12",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer.template",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/wordperfect",
+          "targetMediaType": "application/rtf",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.template.macroenabled.12",
+          "targetMediaType": "application/vnd.oasis.opendocument.text",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "text/html",
+          "targetMediaType": "application/pdf",
+          "priority": 150,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.sun.xml.writer",
+          "targetMediaType": "text/html",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.document.macroenabled.12",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.oasis.opendocument.text",
+          "targetMediaType": "image/png",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/wordperfect",
+          "targetMediaType": "application/msword",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        },
+        {
+          "sourceMediaType": "application/vnd.ms-word.template.macroenabled.12",
+          "targetMediaType": "image/jpeg",
+          "priority": 50,
+          "maxSourceSizeBytes": -1
+        }
+      ],
+      "transformOptions": [
+        "IgnoredImageMagickLikeThumbnail",
+        "LibreOfficePDF",
+        "LibreOfficeSpreadsheet",
+        "LibreOfficeThumbnail"
+      ]
+    }
+  ]
+}

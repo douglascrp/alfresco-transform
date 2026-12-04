@@ -1,3 +1,8 @@
+# Standalone T-Engine only. For ACS Community Share/doclib pipelines that expect the
+# transformer name "libreoffice", also deploy the repository-side alias example:
+#   examples/alfresco-repo/0200-acosix-libreoffice-alias.json
+# → tomcat/shared/classes/alfresco/extension/transform/pipelines/
+# Docs: ../docs/LibreOfficeTransformer.md#alfresco-repository-integration
 
 services:
     transformer:
