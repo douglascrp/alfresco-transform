@@ -56,6 +56,8 @@ The image installs:
 - Metric-compatible fonts (Liberation, DejaVu, Noto, Carlito, Caladea)
 - **Microsoft core fonts** via `ttf-mscorefonts-installer` (EULA accepted non-interactively at image build time; fonts are downloaded during the build and are **not** redistributed in this Git repository)
 - A language pack / dictionary derived from build-arg `LIBREOFFICE_LOCALE` (Maven property `libreoffice.locale`, default `pt-BR`)
+- Matching OS locale generated at image build time (`pt-BR` → `pt_BR.UTF-8`) so `LANG` / `LC_ALL` work without `setlocale` warnings
+- Writable `$HOME` for the `transformer` user (required by LibreOffice / dconf under `/var/lib/acosix-transformer/transformer`)
 
 Example:
 

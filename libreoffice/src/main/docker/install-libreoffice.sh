@@ -9,9 +9,41 @@ export DEBIAN_FRONTEND=noninteractive
 
 echo "Installing LibreOffice with locale=${LIBREOFFICE_LOCALE}"
 
+# Derive langpack / dictionary package suffix from locale (pt-BR -> pt-br, de -> de, en-US -> skip extras)
+normalize_locale() {
+  echo "$1" | tr '[:upper:]' '[:lower:]' | tr '_' '-'
+}
+
+# Map BCP47-ish locale to POSIX (pt-BR -> pt_BR.UTF-8, de -> de_DE.UTF-8)
+to_posix_locale() {
+  local input="$1"
+  local base encoding="UTF-8"
+  if [[ "${input}" == *.* ]]; then
+    encoding="${input##*.}"
+    base="${input%.*}"
+  else
+    base="${input}"
+  fi
+  base="$(echo "${base}" | tr '-' '_')"
+  local lang="${base%%_*}"
+  if [[ "${base}" == *_* ]]; then
+    local region
+    region="$(echo "${base#*_}" | tr '[:lower:]' '[:upper:]')"
+    echo "${lang}_${region}.${encoding}"
+  else
+    local upper
+    upper="$(echo "${lang}" | tr '[:lower:]' '[:upper:]')"
+    echo "${lang}_${upper}.${encoding}"
+  fi
+}
+
+LOCALE_NORM="$(normalize_locale "${LIBREOFFICE_LOCALE}")"
+POSIX_LOCALE="$(to_posix_locale "${LIBREOFFICE_LOCALE}")"
+LANGPACK_CODE="${LOCALE_NORM}"
+
 apt-get update
 
-# Core LibreOffice + common fonts / runtime deps
+# Core LibreOffice + common fonts / runtime deps + locales for LANG/LC_ALL
 apt-get install -y --no-install-recommends \
   libreoffice \
   libreoffice-writer \
@@ -19,6 +51,7 @@ apt-get install -y --no-install-recommends \
   libreoffice-impress \
   libreoffice-draw \
   libreoffice-java-common \
+  locales \
   fontconfig \
   fonts-liberation \
   fonts-dejavu-core \
@@ -30,20 +63,19 @@ apt-get install -y --no-install-recommends \
   wget \
   ca-certificates
 
+# Generate OS locale so LANG/LC_ALL=pt_BR.UTF-8 (etc.) work at runtime
+if ! grep -qE "^${POSIX_LOCALE}[[:space:]]+UTF-8" /etc/locale.gen 2>/dev/null; then
+  echo "${POSIX_LOCALE} UTF-8" >> /etc/locale.gen
+fi
+locale-gen "${POSIX_LOCALE}"
+echo "Generated OS locale ${POSIX_LOCALE}"
+
 # Microsoft core fonts (EULA accepted non-interactively; fonts downloaded at build time)
 echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | debconf-set-selections
 apt-get install -y --no-install-recommends ttf-mscorefonts-installer || {
   echo "WARN: ttf-mscorefonts-installer unavailable via apt — installing from Debian contrib package if possible"
   apt-get install -y --no-install-recommends wget
 }
-
-# Derive langpack / dictionary package suffix from locale (pt-BR -> pt-br, de -> de, en-US -> skip extras)
-normalize_locale() {
-  echo "$1" | tr '[:upper:]' '[:lower:]' | tr '_' '-'
-}
-
-LOCALE_NORM="$(normalize_locale "${LIBREOFFICE_LOCALE}")"
-LANGPACK_CODE="${LOCALE_NORM}"
 
 # en / en-us typically ship with the base package
 if [[ "${LANGPACK_CODE}" != "en" && "${LANGPACK_CODE}" != "en-us" && "${LANGPACK_CODE}" != "en-gb" ]]; then
@@ -78,6 +110,11 @@ fc-cache -f
 # Record locale for runtime
 mkdir -p /var/lib/acosix-transformer
 echo "${LIBREOFFICE_LOCALE}" > /var/lib/acosix-transformer/libreoffice.locale
+
+# Base image creates user "transformer" with -M (no home). LibreOffice/dconf need a writable $HOME.
+TRANSFORMER_HOME=/var/lib/acosix-transformer/transformer
+mkdir -p "${TRANSFORMER_HOME}/.cache"
+chown -R transformer:transformer "${TRANSFORMER_HOME}"
 
 apt-get clean
 rm -rf /var/lib/apt/lists/*
