@@ -147,7 +147,6 @@ public class LibreOfficeTransformerIT
                 officeManager, formatRegistry);
 
         final Map<String, String> options = new HashMap<>();
-        options.put("pdfa", "true");
         if (this.targetMimetype.startsWith("image/"))
         {
             options.put("resizeWidth", "320");

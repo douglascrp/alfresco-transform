@@ -94,7 +94,7 @@ Override any property with environment variables prefixed by `T_` (for example `
 
 | Option | Applies to | Remarks |
 | :--- | :--- | :--- |
-| pdfa | PDF targets | Defaults to `true` (PDF/A-1b via `SelectPdfVersion`) |
+| pdfa | PDF targets | Defaults to `false` (regular PDF, as Alfresco's engine); `true` produces PDF/A-1b via `SelectPdfVersion` |
 | pageLimit | PDF targets | Exports pages `1..N` |
 | exportBookmarks | PDF targets | Optional boolean |
 | resizeWidth / resizeHeight / maintainAspectRatio | Image targets | Pixel dimensions for PNG/JPEG export |

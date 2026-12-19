@@ -109,7 +109,7 @@ public final class FilterOptionsMapper
 
     private static void applyPdfOptions(final Map<String, Object> storeProperties, final Map<String, String> options)
     {
-        final boolean pdfa = parseBoolean(options.get("pdfa"), true);
+        final boolean pdfa = parseBoolean(options.get("pdfa"), false);
         if (pdfa)
         {
             // 1 = PDF/A-1b

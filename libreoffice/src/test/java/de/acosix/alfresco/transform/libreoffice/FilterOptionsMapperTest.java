@@ -16,6 +16,7 @@
 package de.acosix.alfresco.transform.libreoffice;
 
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
 
 import java.util.Collections;
@@ -63,6 +64,15 @@ public class FilterOptionsMapperTest
 
         assertEquals(1, store.get("SelectPdfVersion"));
         assertEquals("1-3", store.get("PageRange"));
+    }
+
+    @Test
+    public void producesRegularPdfByDefault()
+    {
+        final Map<String, Object> store = FilterOptionsMapper.buildStoreProperties(pdf, DocumentFamily.TEXT, "application/msword",
+                "application/pdf", new HashMap<>());
+
+        assertNull(store.get("SelectPdfVersion"));
     }
 
     @Test
